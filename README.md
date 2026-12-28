@@ -1,19 +1,20 @@
 # Claude YouTube Skills
 
-An open-source collection of custom Claude skills, prompts, and reusable workflows designed specifically for YouTube video creation.
+An open-source collection of structured Claude skill specifications (`SKILL.md`) for YouTube video planning, animation pre-production, and creator campaign operations.
 
-## What's Inside
-* **Research & Ideation** – Structured prompts for topic validation, angle generation, and audience retention planning.
-* **Scripting Workflows** – Modular templates for hooks, story arcs, pacing, and clear call-to-actions.
-* **Production Helpers** – Skills for generating titles, description SEO, chapter timestamps, and thumbnail concepts.
+## Included Skills
+* **Stream Highlights Engine** (`skills/stream-highlights-engine/SKILL.md`) – Multi-stage pipeline for turning timestamps, transcripts, and chat markers into ranked short-form clips and VOD chapters.
+* **Animated Storyboard Architect** (`skills/animated-storyboard-architect/SKILL.md`) – Pre-production specification for vertical (9:16) and horizontal (16:9) animated videos with beat sheets, continuity IDs, and audio cues.
+* **Creator Campaign Ops** (`skills/creator-campaign-ops/SKILL.md`) – Workflow for normalizing sponsor briefs, deliverables, rights/usage windows, and pre-publish compliance checks.
 
 ## How to Use
-1. Browse the skill files in this repository.
-2. Copy the workflow or prompt structure into your Claude Project or custom instructions.
-3. Customize the tone, niche, and target audience placeholders to fit your channel.
+1. Open the relevant `SKILL.md` file in `skills/`.
+2. Load or paste the specification into your Claude workflow or project instructions.
+3. Provide the required inputs (timestamps, runtime targets, or campaign notes) and verify outputs manually before publishing.
 
-## Status
-This repository is actively maintained and expanding as I test and refine new Claude-based workflows across different video formats.
+## Scope & Attribution
+* These specifications are original workflow drafts created for this repository; third-party tool archives are referenced separately where relevant rather than copied here.
+* Nothing in this repository replaces legal review, copyright clearance, or manual editorial QA.
 
 ## License
 Released under the [MIT License](LICENSE).
